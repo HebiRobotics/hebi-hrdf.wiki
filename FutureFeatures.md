@@ -6,9 +6,9 @@
 * Integrating velocity and effort limits.
 * Robot Elements tag: change from "one output interface" to "zero or more output interfaces"; potentially clarify this in the actuator, link, bracket, rigid body, and joint tags.
 * `actuator` element: add the following optional attributes:
-** `family` (string) Can be used to look up an associated group of physical modules if desired. Defaults to the `robot` ancestor element's value if not given.
-** `name` (string) Can be used to look up an associated group of physical modules if desired. Default is empty string.
-** `torque_offset` (floating point, Nm) Can be used to set a constant torque offset (e.g., to approximate an added spring).  Defaults to "0".
+ * `family` (string) Can be used to look up an associated group of physical modules if desired. Defaults to the `robot` ancestor element's value if not given.
+ * `name` (string) Can be used to look up an associated group of physical modules if desired. Default is empty string.
+ * `torque_offset` (floating point, Nm) Can be used to set a constant torque offset (e.g., to approximate an added spring).  Defaults to "0".
 * Note conflicts on output rotation and translation for rigid bodies: is the default "not given" or "identity"?  If this is given, can we define "output" child elements"  If so, can that "output" element define its own rotation and translation?
 * Output element: see proposed element description below.
 *- Should we allow any "output" elements on a one-output body? Or force the element list / "chain" style here?
