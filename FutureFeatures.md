@@ -1,7 +1,6 @@
 
 ## Future version changes:
 
-* Adding an `<end-effector>` element.
 * Integrating joint limits
 * Integrating velocity and effort limits.
 * Robot Elements tag: change from "one output interface" to "zero or more output interfaces"; potentially clarify this in the actuator, link, bracket, rigid body, and joint tags.
