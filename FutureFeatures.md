@@ -24,6 +24,7 @@
 * Do we need to support some some of "sub tree reference"?  E.g., to load in Edward, the demo code would want to just start with a robot model for each arm.  If we pass in a "root body" reference when parsing the file (e.g., find the element with a given family/name), we could then extract just that sub tree (in this case, a pure kinematic chain).
 * Extending the above "subtree" idea -- what about "start + end" references?
 * If we support 'trees', we should allow for "tree-less" implementation support.  In this case, the existence of more than one output interface can be ignored, and any XML files with more than one output interface specified are invalid.
+* Have tree branches/outputs have an "ID", so they can be referenced by name in the API.
 
 
 
