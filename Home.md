@@ -8,6 +8,7 @@ The current version of HRDF format is described in the FORMAT.md file in this re
 
 [Test Cases](TestCases)
 
+[Release Process](ReleaseProcess)
 
 
 
